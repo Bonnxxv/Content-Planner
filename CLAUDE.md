@@ -13,9 +13,9 @@ Semua output **hanya boleh disimpan sebagai file lokal** di folder project ini. 
 Format output yang benar:
 | Kebutuhan | Cara yang benar |
 |---|---|
-| PPT / presentasi | File **`.pptx` lokal** (skill `pptx`), simpan di `ppt/` |
+| PPT / presentasi | File **`.pptx` lokal** (skill `pptx`), simpan di `ppt/` dalam folder user |
 | Modul / SOP / dokumen | File **`.md` atau `.docx` lokal**, simpan di `modul/` |
-| Jurnal | File **`.md` lokal**, simpan di `jurnal/` |
+| Jurnal | File **`.md` lokal**, simpan di `jurnal/` dalam folder user |
 | Brainstorming | File **`.md` lokal** atau langsung di chat terminal |
 | Visual / mockup | File **`.html` / `.png` lokal**, tidak dipublish |
 | Spreadsheet / laporan data | File **`.xlsx` / `.csv` lokal** |
@@ -25,12 +25,35 @@ Kirim ke layanan pihak ketiga (Google Drive, Figma, Higgsfield, dll.) **hanya ji
 ---
 
 
+## Pemakai laptop dan foldernya
+
+Di awal setiap percakapan, sebelum mengerjakan apa pun, cek siapa pemakai laptop ini dengan `git config --local planner.user`.
+
+**Kalau kosong, berarti repo baru di-clone.** Lakukan ini dulu:
+1. Tanya: "Laptop ini dipakai siapa: Bona, Asep, atau Rehan?" Jangan menebak dari nama komputer atau nama akun git.
+2. Simpan jawabannya: `git config --local planner.user <Nama>`. Ini hanya tersimpan di laptop itu dan tidak ikut ke GitHub.
+3. Tanya username GitHub-nya, lalu isi `git config --local user.name <Nama>` dan `git config --local user.email <username>@users.noreply.github.com`. Jangan pakai email pribadi, karena email di commit bisa dilihat publik.
+4. Kalau jawabannya orang lain, misalnya Jasson, tanya mau bekerja di folder siapa. Jangan membuat folder baru tanpa diminta.
+
+**Kalau sudah terisi,** langsung pakai nama itu dan jangan tanya lagi.
+
+Setelah tahu pemakainya:
+- Semua hasil kerja disimpan di foldernya: `Bona/`, `Asep/`, atau `Rehan/`. Kalau di folder itu ada skill atau aturan penulisan, ikuti.
+- Rencana, brief, dan script dibuat untuk akun yang dia pegang (lihat Konteks Pekerjaan), kecuali dia meminta akun lain.
+- Folder orang lain boleh dibaca, tetapi jangan diubah kecuali user memintanya.
+- `CLAUDE.md`, `modul/`, dan `referensi/` dipakai bersama. Ubah hanya kalau user memintanya, karena langsung berlaku untuk semua orang.
+
+**Supaya brief tidak bentrok,** sebelum membuat rencana, brief, atau script:
+1. Pull dulu.
+2. Cek `riwayat-konten.md` di **ketiga** folder: angle yang sudah dipakai di minggu tayang yang sama, dan hook yang pernah dipakai. Cari dengan grep, jangan baca seluruh file.
+3. Begitu angle dan hook dipilih, catat di `riwayat-konten.md` milik user lalu langsung push, sebelum brief lengkapnya ditulis.
+
 ## Aturan Git (berlaku di semua laptop tim)
 
 Repo ini dipakai bersama oleh Bona, Asep, dan Rehan, masing-masing dengan Claude di laptopnya sendiri. **Claude yang mengerjakan pull dan push, otomatis, tanpa perlu diminta atau bertanya dulu.** Semua langsung di branch `main`, tanpa branch baru atau pull request. Repo GitHub ini adalah pengecualian dari aturan "layanan pihak ketiga" di atas.
 
-1. **Sebelum mulai kerja:** jalankan `git pull --rebase --autostash`. Kalau `CLAUDE.md` atau file di `modul/` ikut berubah, baca ulang file itu.
-2. **Setelah ada hasil kerja yang selesai:** commit hanya file yang dikerjakan, sebut nama filenya satu per satu. Jangan pakai `git add .` atau `git add -A`. Tulis pesan commit singkat dalam bahasa Indonesia, lalu `git push`.
+1. **Pull sesering mungkin** dengan `git pull --rebase --autostash`: di awal percakapan, setiap kali user memberi tugas baru yang memakai isi project, dan tepat sebelum membuat rencana, brief, atau task. Kalau `CLAUDE.md` atau file di `modul/` ikut berubah, baca ulang file itu.
+2. **Setiap ada perubahan di project, langsung commit, pull, dan push.** Jangan ditumpuk sampai akhir percakapan. Commit hanya file yang dikerjakan, sebut nama filenya satu per satu. Jangan pakai `git add .` atau `git add -A`. Tulis pesan commit singkat dalam bahasa Indonesia.
 3. **Kalau push ditolak** karena ada perubahan baru dari orang lain: pull lagi dengan perintah di nomor 1, lalu push ulang. **Jangan pernah** `git push --force`.
 4. **Kalau isi file bentrok (conflict):** berhenti, tunjukkan kedua versinya ke user, dan tunggu keputusan user. Jangan menimpa pekerjaan orang lain.
 5. **Kalau git meminta login:** minta user login sendiri dengan akun GitHub miliknya. Jangan meminta password atau token di chat.

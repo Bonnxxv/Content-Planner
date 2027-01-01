@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.9, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.10, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -107,6 +107,8 @@ Penilaian 72 jam [Usulan]:
 
 **Footage:** 1 footage = 1 video = 1 akun. Kalau 2 akun memakai angle yang sama, lokasi atau tangan, hook, dan alurnya harus beda. Ini pengganti jeda antar akun. Dasarnya: 11 sampai 17 Oktober 2026, 3 akun kena pembatasan karena footage diambil bareng, dan median views turun 79 sampai 95%.
 
+**Cek bentrok antar orang:** sebelum memilih angle dan hook, pull dulu lalu cek `riwayat-konten.md` di folder Bona, Asep, dan Rehan. Batas A3 dihitung dari gabungan ketiganya. Begitu dipilih, catat di riwayat milik sendiri dan langsung push.
+
 **Struktur akun toko:** 2 paragraf seperti aturan lama. Masalah, akibat, jembatan, lalu solusi, cara pakai, dan nama produk di kalimat terakhir.
 
 **Struktur akun pemasaran [Usulan]:**
@@ -161,11 +163,11 @@ Satu video satu task, selalu jenis **Content** supaya muncul di kalender. Task d
 
 Diputuskan Bona 1 Januari 2027, setelah MCP, Chrome, dan impor Excel dicoba.
 
-1. Claude menampilkan rencana satu gelombang: akun, tanggal, angle, produk, hook, dan inti VO.
+1. Claude mengecek riwayat ketiga folder, lalu menampilkan rencana satu gelombang: akun, tanggal, angle, produk, hook, dan inti VO. Angle dan hook dicatat di riwayat dengan status `rencana`.
 2. Bona mengoreksi sampai final, lalu menyetujui. Semua revisi terjadi di tahap ini, karena mengubah detail task setelah dibuat tidak dianjurkan.
 3. Claude mengecek aturan script dan klaim produk.
 4. Claude membuat task satu per satu dengan `buat_task`. Brief lengkap langsung ditulis di task, tidak dibuatkan file terpisah supaya hemat token.
-5. Claude mencocokkan jumlah dan isinya dengan `daftar_task`, lalu melaporkan yang berhasil dan yang ditolak.
+5. Claude mencocokkan jumlah dan isinya dengan `daftar_task`, lalu melaporkan yang berhasil dan yang ditolak. Status di riwayat diubah menjadi `task`.
 
 Pembagian kerja tetap walau peran tidak diisi di web: Jasson syuting, pemegang akun brief dan edit.
 
@@ -194,5 +196,5 @@ Pembagian kerja tetap walau peran tidak diisi di web: Jasson syuting, pemegang a
 
 - **Lebih dari satu PIC lewat MCP** belum diuji. Dicek di gelombang pertama.
 - **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan. Persona akun lain di pipeline lama masih "contoh awal".
-- **Riwayat hook bersama** di repo, supaya Claude milik Bona, Asep, dan Rehan tidak memakai hook yang sama.
+- **Hook lama** dari sebelum Januari 2027 belum dimasukkan ke `riwayat-konten.md`, jadi aturan A1 baru terjaga untuk konten baru.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
