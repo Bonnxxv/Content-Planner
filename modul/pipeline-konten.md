@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.1, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.2, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -157,42 +157,36 @@ Satu video satu task, selalu jenis **Content** supaya muncul di kalender. Task d
 | Penempatan dan rasio | Reels / Short, 9:16 | Reels / Short, 9:16 |
 | Talent | kosong | kosong |
 
-### Jalur pembuatan
+### Jalur pembuatan: lewat MCP Aquaspray Digi
 
-| Jalur | Untuk | Alasan |
+Semua task dibuat, dibaca, diubah, dan diarsipkan Claude lewat MCP. Impor Excel tidak dipakai.
+
+| Pekerjaan | Alat | Catatan |
 |---|---|---|
-| **Impor Excel di web** | 168 task akun pemasaran per minggu | Sekali unggah sampai 500 baris, produk dan rasio ikut terisi |
-| **MCP `buat_task`** | 6 task akun toko, atau task susulan | Satu task sekali panggil, produk dan rasio tidak bisa diisi |
+| Buat | `buat_task` | Satu panggilan satu task |
+| Baca | `daftar_task`, `performa_post_task` | Cek dulu supaya tidak ada task dobel |
+| Ubah | `ubah_task` | Judul, brief, prioritas, PIC, akun, jadwal, tahap. Perlu id task |
+| Batal | `arsip_task`, `pulihkan_task` | Tidak ada hapus permanen |
 
-Urutan jalur impor:
-1. Claude membuat file Excel sesuai templat.
-2. Bona mengunggah di Content › Impor, memeriksa pratinjau, lalu Simpan. Sebelum Simpan belum ada yang tersimpan.
-3. Saring task yang baru masuk, centang semua, lalu **Ubah PIC › Tambah**: Jason dengan peran Syuting.
-4. Ulangi untuk pemegang akun dengan peran Edit.
-5. Isi pilar. Belum ada kolomnya di templat, dan belum ditemukan ubah massalnya.
+Urutan:
+1. Claude menampilkan daftar task satu gelombang: judul, akun, tanggal, PIC.
+2. Bona menyetujui daftar itu.
+3. Claude membuat task satu per satu, lalu mencocokkan jumlahnya dengan `daftar_task`.
+4. Claude melaporkan yang berhasil dan yang ditolak.
 
-### Isi kolom templat impor
+Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmandor77 - kanopi bolong bekas paku`.
 
-| Kolom | Diisi |
+**Belum bisa diisi lewat MCP** (dicek 1 Januari 2027, di `buat_task` maupun `ubah_task`):
+
+| Isian | Sementara |
 |---|---|
-| Judul | `Kode angle - akun - masalah` [Usulan] |
-| Brief | Brief lengkap, maksimal 6.000 karakter |
-| Tayang / Produksi | Tanggal tayang / tanggal ambil gambar |
-| Materi, Durasi, Rasio | video, 15–30 detik, 9:16 |
-| Jumlah aset, Talent, Kampanye | kosong |
-| Penerima | Email pemegang akun saja, otomatis menjadi PIC brief |
-| Platform + Akun | Persis seperti di tab Pilihan, misalnya `TikTok Shop · Marketing · @abangmandor77` |
-| SKU produk | `Rubber Sealant Seal & Protect`, `Gaps & Crack Foam Sealant`, `FIXNAT Tile Grout`, `SlipShield Anti Slip Coating` |
-| Objective | Toko: Awareness (menjadi Branding). Pemasaran: Conversion (menjadi Selling) |
-| Prioritas | normal |
-
-**Email tidak ditulis di repo**, karena repo ini publik. File impor yang berisi email juga tidak ikut di-commit.
+| Peran PIC (Brief, Edit, Syuting) | "Ubah PIC" massal di web |
+| Pilar, produk, rasio, penempatan | Diisi di web. Ubah massalnya belum ditemukan |
 
 ## 9. Yang masih terbuka
 
-- **Pilar belum bisa diisi massal.** Perlu ditanyakan ke tim web: bisakah kolom Pilar ditambahkan ke templat impor.
-- **Nama akun Official di templat.** Pilihan `TikTok Shop · Official` hanya memuat @aquaspraycare. Untuk @aquasprayofficial perlu diuji satu baris di pratinjau impor.
-- **Kampanye.** Satu-satunya pilihan di templat adalah "Musim Hujan Musim Cuan". Dikosongkan sampai Bona memutuskan.
-- **Persona belum ada** untuk kaklaras.official dan abangtukang42. Persona akun lain di pipeline lama masih "contoh awal".
+- **Isian yang belum ada di MCP.** Minta tim web menambahkan peran PIC, pilar, produk, rasio, dan penempatan ke `buat_task` dan `ubah_task`.
+- **Uji satu task** untuk melihat peran PIC bawaan dan apakah id task ikut keluar.
+- **Persona** kaklaras.official dan abangtukang42 diisi sendiri oleh Asep. Persona akun lain di pipeline lama masih "contoh awal".
 - **Riwayat hook bersama** di repo, supaya Claude milik Bona, Asep, dan Rehan tidak memakai hook yang sama.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
