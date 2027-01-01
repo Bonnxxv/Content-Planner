@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.3, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.4, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -154,7 +154,8 @@ Satu video satu task, selalu jenis **Content** supaya muncul di kalender. Task d
 | Pilar | Edukasi | Promosi |
 | PIC Brief dan Edit | Bona | Pemegang akun (Asep atau Rehan) |
 | PIC Syuting | Jason Matthew Effruan | Jason Matthew Effruan |
-| Penempatan dan rasio | Reels / Short, 9:16 | Reels / Short, 9:16 |
+| Produk | 1 produk | 1 produk |
+| Penempatan dan rasio | kosong | kosong |
 | Talent | kosong | kosong |
 
 ### Jalur pembuatan: lewat MCP Aquaspray Digi
@@ -185,11 +186,21 @@ Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmand
 | Isian | Sementara |
 |---|---|
 | Peran PIC (Brief, Edit, Syuting) | "Ubah PIC" massal di web |
-| Pilar, produk, rasio, penempatan | Diisi di web. Ubah massalnya belum ditemukan |
+| Pilar | Diisi di web. Ubah massalnya belum ditemukan |
+| Produk | Ditulis Claude di baris pertama brief, memakai nama di web |
+
+**Satu konten satu produk**, tidak boleh lebih. Nama produk di web:
+
+| Produk | Nama di web |
+|---|---|
+| Seal & Protect | Rubber Sealant Seal & Protect |
+| Gaps & Cracks | Gaps & Crack Foam Sealant |
+| FIXNAT | FIXNAT Tile Grout |
+| SlipShield | SlipShield Anti Slip Coating |
 
 ## 9. Yang masih terbuka
 
-- **Isian yang belum ada di MCP.** Minta tim web menambahkan peran PIC, pilar, produk, rasio, dan penempatan ke `buat_task` dan `ubah_task`.
+- **Isian yang belum ada di MCP.** Minta tim web menambahkan peran PIC dan pilar ke `buat_task` dan `ubah_task`.
 - **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan. Persona akun lain di pipeline lama masih "contoh awal".
 - **Riwayat hook bersama** di repo, supaya Claude milik Bona, Asep, dan Rehan tidak memakai hook yang sama.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
