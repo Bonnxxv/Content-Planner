@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.11, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.12, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -97,13 +97,15 @@ Penilaian 72 jam [Usulan]:
 
 | Kode | Aturan | Status |
 |---|---|---|
-| A1 | Kalimat hook boleh dipakai lagi setelah **90 hari [Usulan]** sejak tayang terakhir, dihitung dari semua akun. Kalimat yang cuma diubah sedikit dianggap hook yang sama | **Diubah** |
+| A1 | Kalimat hook yang sama tidak boleh dipakai lagi. Ide hook yang sama boleh dipakai lagi setelah **30 hari** sejak tayang terakhir, dihitung dari semua akun, asal kalimatnya dibuat berbeda. Mengganti satu dua kata atau ejaan belum dihitung berbeda | **Diubah** |
 | A2 | Kemiripan VO dengan naskah lama dan caption 90 hari terakhir di bawah 0,45 | Tetap |
-| A3 | 1 angle maksimal dipakai **2 akun** per minggu, dan 1 kali per minggu dalam satu akun | **Diubah** |
+| A3 | 1 angle maksimal dipakai **2 akun** per minggu, dan 1 kali per minggu dalam satu akun. Akun pemasaran baru mengulang angle yang sama setelah 4 minggu. Akun toko: 1 masalah besar maksimal 1 video per minggu per akun [Usulan] | **Diubah** |
 | A4 | Varian beda minimal 2 dari 4: angle, tipe hook, akibat, lokasi | Tetap |
 | A5 | Struktur VO, lihat di bawah | **Diubah** untuk akun pemasaran |
 | A6 | Kata terlarang, lihat di bawah | **Diubah** untuk akun pemasaran |
 | A7 | Persona tetap per akun. Jeda antar akun **dihapus**. Jeda dalam satu akun 4 jam [Usulan] | **Diubah** |
+
+**Masalah besar** = beberapa angle yang di mata penonton terlihat sama. Contoh: kanopi bocor mencakup SP01, SP02, SP08, SP11, GC04, dan GC11. Ganti kode angle saja belum dihitung ganti masalah.
 
 **Footage:** 1 footage = 1 video = 1 akun. Kalau 2 akun memakai angle yang sama, lokasi atau tangan, hook, dan alurnya harus beda. Ini pengganti jeda antar akun. Dasarnya: 11 sampai 17 Oktober 2026, 3 akun kena pembatasan karena footage diambil bareng, dan median views turun 79 sampai 95%.
 
@@ -195,7 +197,7 @@ Pembagian kerja tetap walau peran tidak diisi di web: Jasson syuting, pemegang a
 ## 9. Yang masih terbuka
 
 - **Lebih dari satu PIC lewat MCP** belum diuji. Dicek di gelombang pertama.
-- **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan. Persona akun lain di pipeline lama masih "contoh awal".
-- **Jarak pakai ulang hook** (A1) belum diputuskan Bona. 90 hari diusulkan supaya sama dengan jendela cek caption di A2.
+- **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan, di folder masing-masing. Persona akun lain di pipeline lama masih "contoh awal".
+- **Batas masalah besar di akun toko** (A3) belum diputuskan Bona. Dasarnya: di Desember 2026, 8 dari 10 konten toko yang tercatat membahas kanopi.
 - **Hook akun pemasaran sebelum 2027** hampir semuanya tidak tercatat. Yang tersimpan hanya caption, bukan kalimat hook di video.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.

@@ -2,7 +2,7 @@
 
 Versi 1, 1 Januari 2027. Isi: 96 angle, 24 per produk. 30 dari bank lama, 66 baru.
 
-Angle = satu masalah yang bisa dilihat kamera, di satu tempat. Angle bukan hook. Kalimat hook boleh dipakai lagi setelah jarak waktu di aturan A1 (`modul/pipeline-konten.md`).
+Angle = satu masalah yang bisa dilihat kamera, di satu tempat. Angle bukan hook. Aturan pakai ulang hook ada di A1, aturan pengulangan angle di A3 (`modul/pipeline-konten.md`).
 
 ## Cara pakai
 

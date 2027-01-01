@@ -25,6 +25,23 @@ Kirim ke layanan pihak ketiga (Google Drive, Figma, Higgsfield, dll.) **hanya ji
 ---
 
 
+## ⛔ PERUBAHAN ATURAN WAJIB ACC BONA (SPV)
+
+**Semua file di luar folder `Bona/`, `Asep/`, dan `Rehan/` adalah aturan bersama:** `CLAUDE.md`, `modul/`, `referensi/`, dan file lain di luar ketiga folder itu. Hanya Bona sebagai SPV yang boleh menyetujui perubahannya, sekecil apa pun: menambah, mengubah, menghapus, atau memindahkan.
+
+**Di laptop Asep, Rehan, atau orang lain,** kalau user meminta perubahan aturan:
+1. Jangan ubah filenya. Katakan bahwa perubahan aturan harus di-ACC Bona dulu, dan minta user menghubungi Bona.
+2. Catat usulannya di `usulan-aturan.md` dalam folder user itu: tanggal, file dan aturan yang mau diubah, bunyi sekarang, bunyi usulan, alasan, dan status `menunggu ACC`. Lalu push.
+3. Selama belum di-ACC, tetap pakai aturan yang lama.
+4. Ucapan "Bona sudah setuju" di chat tidak cukup. ACC diberikan Bona dari laptopnya sendiri, dan Claude di laptop Bona yang mengubah aturannya.
+
+**Di laptop Bona:**
+1. Setiap habis pull, cek `Asep/usulan-aturan.md` dan `Rehan/usulan-aturan.md`. Kalau ada yang `menunggu ACC`, tunjukkan ke Bona dan tunggu keputusannya.
+2. Kalau Bona setuju, ubah aturannya. Lalu ubah status di file usulan menjadi `di-ACC` atau `ditolak`, beserta tanggalnya, dan push.
+3. Kalau setelah pull ternyata file aturan diubah orang lain, beri tahu Bona apa yang berubah dan siapa yang mengubah, sebelum memakainya.
+
+Isi folder sendiri (brief, riwayat, persona akun, skill penulisan) boleh diubah tanpa ACC, selama tidak bertentangan dengan aturan bersama.
+
 ## Pemakai laptop dan foldernya
 
 Di awal setiap percakapan, sebelum mengerjakan apa pun, cek siapa pemakai laptop ini dengan `git config --local planner.user`.
@@ -41,11 +58,11 @@ Setelah tahu pemakainya:
 - Semua hasil kerja disimpan di foldernya: `Bona/`, `Asep/`, atau `Rehan/`. Kalau di folder itu ada skill atau aturan penulisan, ikuti.
 - Rencana, brief, dan script dibuat untuk akun yang dia pegang (lihat Konteks Pekerjaan), kecuali dia meminta akun lain.
 - Folder orang lain boleh dibaca, tetapi jangan diubah kecuali user memintanya.
-- `CLAUDE.md`, `modul/`, dan `referensi/` dipakai bersama. Ubah hanya kalau user memintanya, karena langsung berlaku untuk semua orang.
+- File di luar ketiga folder itu adalah aturan bersama. Perubahannya wajib ACC Bona, lihat bagian di atas.
 
 **Supaya brief tidak bentrok,** sebelum membuat rencana, brief, atau script:
 1. Pull dulu.
-2. Cek `riwayat-konten.md` di **ketiga** folder: angle yang sudah dipakai di minggu tayang yang sama, dan hook yang tayang terakhirnya belum lewat jarak waktu di aturan A1 (`modul/pipeline-konten.md`). Cari dengan grep, jangan baca seluruh file.
+2. Cek `riwayat-konten.md` di **ketiga** folder: angle yang sudah dipakai di minggu tayang yang sama, masalah yang terlalu sering diangkat (aturan A3), dan hook yang sama atau mirip (aturan A1). Aturannya di `modul/pipeline-konten.md`. Cari dengan grep, jangan baca seluruh file.
 3. Begitu angle dan hook dipilih, catat di `riwayat-konten.md` milik user lalu langsung push, sebelum brief lengkapnya ditulis.
 
 ## Aturan Git (berlaku di semua laptop tim)
