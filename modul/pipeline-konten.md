@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.4, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.5, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -173,11 +173,12 @@ Urutan:
 1. Claude menampilkan daftar task satu gelombang: judul, akun, tanggal, PIC.
 2. Bona menyetujui daftar itu.
 3. Claude membuat task satu per satu, lalu mencocokkan jumlahnya dengan `daftar_task`.
-4. Claude melaporkan yang berhasil dan yang ditolak.
+4. Claude mengisi peran PIC dan pilar lewat Chrome, lihat tabel di bawah. Chrome harus terbuka dan Bona sudah login di web.
+5. Claude melaporkan yang berhasil dan yang ditolak.
 
 Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmandor77 - kanopi bolong bekas paku`.
 
-**Hasil uji 1 Januari 2027** (task AQS-016, sudah diarsipkan): membuat, membaca, dan mengarsip berhasil. Id task keluar saat task dibuat, jadi dicatat saat itu juga untuk keperluan `ubah_task`.
+**Hasil uji 1 Januari 2027** (task AQS-016, sudah diarsipkan): membuat, membaca, dan mengarsip lewat MCP berhasil. Mengisi peran PIC dan pilar lewat Chrome juga berhasil. Id task keluar saat task dibuat, jadi dicatat saat itu juga untuk keperluan `ubah_task`.
 
 **Nama akun:** `@aquasprayofficial` ditolak karena dipakai Instagram dan YouTube sekaligus. Untuk TikTok, tulis `Aquaspray Official`. TikTok aquaspraycare bernama `Aqua Spray`, sedangkan `aquaspraycare` tanpa @ adalah Instagram.
 
@@ -185,8 +186,8 @@ Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmand
 
 | Isian | Sementara |
 |---|---|
-| Peran PIC (Brief, Edit, Syuting) | "Ubah PIC" massal di web |
-| Pilar | Diisi di web. Ubah massalnya belum ditemukan |
+| Peran PIC (Brief, Edit, Syuting) | Lewat Chrome, massal: saring per pemegang akun, centang semua, **Ubah PIC › Ganti**, pilih orang dan perannya. Jangan pakai Tambah, karena peran PIC yang sudah ada tidak bisa diubah di sana |
+| Pilar | Lewat Chrome, satu per satu: buka task, tab Brief, Ubah, Pilar, Simpan. Tidak ada ubah massal |
 | Produk | Ditulis Claude di baris pertama brief, memakai nama di web |
 
 **Satu konten satu produk**, tidak boleh lebih. Nama produk di web:
