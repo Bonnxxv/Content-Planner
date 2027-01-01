@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.2, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.3, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -176,7 +176,11 @@ Urutan:
 
 Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmandor77 - kanopi bolong bekas paku`.
 
-**Belum bisa diisi lewat MCP** (dicek 1 Januari 2027, di `buat_task` maupun `ubah_task`):
+**Hasil uji 1 Januari 2027** (task AQS-016, sudah diarsipkan): membuat, membaca, dan mengarsip berhasil. Id task keluar saat task dibuat, jadi dicatat saat itu juga untuk keperluan `ubah_task`.
+
+**Nama akun:** `@aquasprayofficial` ditolak karena dipakai Instagram dan YouTube sekaligus. Untuk TikTok, tulis `Aquaspray Official`. TikTok aquaspraycare bernama `Aqua Spray`, sedangkan `aquaspraycare` tanpa @ adalah Instagram.
+
+**Belum bisa diisi lewat MCP**, dan di task uji memang kosong:
 
 | Isian | Sementara |
 |---|---|
@@ -186,7 +190,6 @@ Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmand
 ## 9. Yang masih terbuka
 
 - **Isian yang belum ada di MCP.** Minta tim web menambahkan peran PIC, pilar, produk, rasio, dan penempatan ke `buat_task` dan `ubah_task`.
-- **Uji satu task** untuk melihat peran PIC bawaan dan apakah id task ikut keluar.
 - **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan. Persona akun lain di pipeline lama masih "contoh awal".
 - **Riwayat hook bersama** di repo, supaya Claude milik Bona, Asep, dan Rehan tidak memakai hook yang sama.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
