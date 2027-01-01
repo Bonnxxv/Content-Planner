@@ -187,6 +187,6 @@ Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmand
 
 - **Isian yang belum ada di MCP.** Minta tim web menambahkan peran PIC, pilar, produk, rasio, dan penempatan ke `buat_task` dan `ubah_task`.
 - **Uji satu task** untuk melihat peran PIC bawaan dan apakah id task ikut keluar.
-- **Persona** kaklaras.official dan abangtukang42 diisi sendiri oleh Asep. Persona akun lain di pipeline lama masih "contoh awal".
+- **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan. Persona akun lain di pipeline lama masih "contoh awal".
 - **Riwayat hook bersama** di repo, supaya Claude milik Bona, Asep, dan Rehan tidak memakai hook yang sama.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
