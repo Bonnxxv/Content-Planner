@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.7, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.8, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -155,40 +155,38 @@ Satu video satu task, selalu jenis **Content** supaya muncul di kalender. Task d
 | PIC Brief dan Edit | Bona | Pemegang akun (Asep atau Rehan) |
 | PIC Syuting | Jason Matthew Effruan | Jason Matthew Effruan |
 | Produk | 1 produk | 1 produk |
-| Penempatan dan rasio | kosong | kosong |
+| Rasio | 9:16 | 9:16 |
+| Penempatan | kosong | kosong |
 | Talent | kosong | kosong |
 
-### Jalur pembuatan: lewat MCP Aquaspray Digi
+### Jalur pembuatan: impor Excel
 
-Semua task dibuat, dibaca, diubah, dan diarsipkan Claude lewat MCP. Impor Excel tidak dipakai.
+Diputuskan Bona 1 Januari 2027, setelah MCP, Chrome, dan impor dicoba.
 
-| Pekerjaan | Alat | Catatan |
-|---|---|---|
-| Buat | `buat_task` | Satu panggilan satu task |
-| Baca | `daftar_task`, `performa_post_task` | Cek dulu supaya tidak ada task dobel |
-| Ubah | `ubah_task` | **Tidak dianjurkan setelah task dibuat.** Hanya kalau ada yang salah, dan atas permintaan Bona. Perlu id task |
-| Batal | `arsip_task`, `pulihkan_task` | Tidak ada hapus permanen |
-
-Urutan:
 1. Claude menampilkan rencana satu gelombang: akun, tanggal, angle, produk, hook, dan inti VO.
-2. Bona mengoreksi sampai final, lalu menyetujui. Semua revisi terjadi di tahap ini.
-3. Claude mengecek aturan script dan klaim produk sebelum mengirim.
-4. Claude membuat task satu per satu, lalu mencocokkan jumlahnya dengan `daftar_task`.
-5. Claude melaporkan yang berhasil dan yang ditolak.
+2. Bona mengoreksi sampai final, lalu menyetujui. Semua revisi terjadi di tahap ini, karena mengubah detail task setelah dibuat tidak dianjurkan.
+3. Claude mengecek aturan script dan klaim produk, lalu membuat file Excel di folder `impor/`.
+4. Bona mengunggah di Content › Impor, memeriksa pratinjau, lalu Simpan.
+5. Claude mencocokkan jumlah dan isinya lewat MCP `daftar_task`.
+6. Bona mengisi peran PIC massal: saring per pemegang akun, centang semua, **Ubah PIC › Ganti**, pilih orang dan perannya.
 
-Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmandor77 - kanopi bolong bekas paku`.
-
-**Hasil uji 1 Januari 2027** (task AQS-016, sudah diarsipkan): membuat, membaca, dan mengarsip lewat MCP berhasil. Mengisi lewat Chrome juga bisa, tetapi **tidak dipakai** karena lambat dan boros token. Id task keluar saat task dibuat, jadi dicatat saat itu juga untuk keperluan `ubah_task`.
-
-**Nama akun:** `@aquasprayofficial` ditolak karena dipakai Instagram dan YouTube sekaligus. Untuk TikTok, tulis `Aquaspray Official`. TikTok aquaspraycare bernama `Aqua Spray`, sedangkan `aquaspraycare` tanpa @ adalah Instagram.
-
-**Belum bisa diisi lewat MCP**, dan di task uji memang kosong:
-
-| Isian | Sementara |
+| Kolom | Diisi |
 |---|---|
-| Peran PIC (Brief, Edit, Syuting) | Diisi Bona di web, massal, 3 kali per minggu: saring per pemegang akun, centang semua, **Ubah PIC › Ganti**, pilih orang dan perannya. Jangan pakai Tambah, karena peran PIC yang sudah ada tidak bisa diubah di sana |
-| Pilar | Dikosongkan sampai ada di MCP. Isian ini opsional, dan nilainya selalu mengikuti kebutuhan |
-| Produk | Ditulis Claude di baris pertama brief, memakai nama di web |
+| Judul [Usulan] | `Kode angle - akun - masalah`, misalnya `SP02 - abangmandor77 - kanopi bolong bekas paku` |
+| Brief | Brief lengkap |
+| Tayang / Produksi | Tanggal tayang / tanggal ambil gambar. Produksi tidak boleh sesudah Tayang |
+| Materi, Durasi, Rasio | video, 15–30 detik, 9:16 |
+| Penerima | Email pemegang akun dan Jasson, dipisah titik koma |
+| Platform + Akun | Persis seperti tab Pilihan. Toko: `TikTok · Aquaspray Official` dan `TikTok · Aqua Spray` (aquaspraycare). Pemasaran: `TikTok Shop · Marketing · @abangmandor77` |
+| Brand | Aquaspray |
+| SKU produk | 1 produk, nama sesuai tabel di bawah |
+| Objective | Toko: Awareness (menjadi Branding). Pemasaran: Conversion (menjadi Selling) |
+| Prioritas | normal |
+| Jumlah aset, Kampanye, Talent | kosong |
+
+**Hasil uji** (AQS-017): produk, rasio, akun, durasi, dan tanggal terisi benar. Peran PIC dan pilar kosong. Pilar dibiarkan kosong sampai ada di templat atau MCP.
+
+**File impor jangan di-commit.** Isinya email tim, sedangkan repo ini publik.
 
 **Satu konten satu produk**, tidak boleh lebih. Nama produk di web:
 
@@ -201,7 +199,7 @@ Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmand
 
 ## 9. Yang masih terbuka
 
-- **Isian yang belum ada di MCP.** Minta tim web menambahkan peran PIC dan pilar ke `buat_task` dan `ubah_task`.
+- **Pilar dan peran PIC** belum ada di templat impor maupun MCP. Minta tim web menambahkannya.
 - **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan. Persona akun lain di pipeline lama masih "contoh awal".
 - **Riwayat hook bersama** di repo, supaya Claude milik Bona, Asep, dan Rehan tidak memakai hook yang sama.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
