@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.6, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.7, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -166,14 +166,15 @@ Semua task dibuat, dibaca, diubah, dan diarsipkan Claude lewat MCP. Impor Excel 
 |---|---|---|
 | Buat | `buat_task` | Satu panggilan satu task |
 | Baca | `daftar_task`, `performa_post_task` | Cek dulu supaya tidak ada task dobel |
-| Ubah | `ubah_task` | Judul, brief, prioritas, PIC, akun, jadwal, tahap. Perlu id task |
+| Ubah | `ubah_task` | **Tidak dianjurkan setelah task dibuat.** Hanya kalau ada yang salah, dan atas permintaan Bona. Perlu id task |
 | Batal | `arsip_task`, `pulihkan_task` | Tidak ada hapus permanen |
 
 Urutan:
-1. Claude menampilkan daftar task satu gelombang: judul, akun, tanggal, PIC.
-2. Bona menyetujui daftar itu.
-3. Claude membuat task satu per satu, lalu mencocokkan jumlahnya dengan `daftar_task`.
-4. Claude melaporkan yang berhasil dan yang ditolak.
+1. Claude menampilkan rencana satu gelombang: akun, tanggal, angle, produk, hook, dan inti VO.
+2. Bona mengoreksi sampai final, lalu menyetujui. Semua revisi terjadi di tahap ini.
+3. Claude mengecek aturan script dan klaim produk sebelum mengirim.
+4. Claude membuat task satu per satu, lalu mencocokkan jumlahnya dengan `daftar_task`.
+5. Claude melaporkan yang berhasil dan yang ditolak.
 
 Format judul [Usulan]: `Kode angle - akun - masalah`, misalnya `SP02 - abangmandor77 - kanopi bolong bekas paku`.
 
