@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.8, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.9, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -132,7 +132,7 @@ Penilaian 72 jam [Usulan]:
 
 Maksimal 6.000 karakter supaya muat di task.
 
-1. Akun, produk, angle, dan jam tayang (form task hanya punya tanggal, jadi jam ditulis di brief)
+1. Dua baris pertama: `Produk: FIXNAT Tile Grout` dan `Pilar: Edukasi`. Lalu akun, angle, dan jam tayang (form task hanya punya tanggal, jadi jam ditulis di brief)
 2. Referensi: link video acuan dan pola yang diambil
 3. Teks hook: 1 utama dan 2 cadangan
 4. Naskah VO
@@ -151,42 +151,35 @@ Satu video satu task, selalu jenis **Content** supaya muncul di kalender. Task d
 | Brand | Aquaspray | Aquaspray |
 | Jenis dan durasi | Video, 15–30 detik | Video, 15–30 detik |
 | Kebutuhan | Branding | Selling |
-| Pilar | Edukasi | Promosi |
-| PIC Brief dan Edit | Bona | Pemegang akun (Asep atau Rehan) |
-| PIC Syuting | Jason Matthew Effruan | Jason Matthew Effruan |
-| Produk | 1 produk | 1 produk |
-| Rasio | 9:16 | 9:16 |
-| Penempatan | kosong | kosong |
+| PIC, nama saja tanpa peran | Bona, Jason Matthew Effruan | Pemegang akun (asep atau Muhammad Raihan Dwi Syaputra), Jason Matthew Effruan |
+| Pilar, ditulis di brief | Edukasi | Promosi |
+| Produk, ditulis di brief | 1 produk | 1 produk |
+| Rasio dan penempatan | kosong | kosong |
 | Talent | kosong | kosong |
 
-### Jalur pembuatan: impor Excel
+### Jalur pembuatan: MCP Aquaspray Digi
 
-Diputuskan Bona 1 Januari 2027, setelah MCP, Chrome, dan impor dicoba.
+Diputuskan Bona 1 Januari 2027, setelah MCP, Chrome, dan impor Excel dicoba.
 
 1. Claude menampilkan rencana satu gelombang: akun, tanggal, angle, produk, hook, dan inti VO.
 2. Bona mengoreksi sampai final, lalu menyetujui. Semua revisi terjadi di tahap ini, karena mengubah detail task setelah dibuat tidak dianjurkan.
-3. Claude mengecek aturan script dan klaim produk, lalu membuat file Excel di folder `impor/`.
-4. Bona mengunggah di Content › Impor, memeriksa pratinjau, lalu Simpan.
-5. Claude mencocokkan jumlah dan isinya lewat MCP `daftar_task`.
-6. Bona mengisi peran PIC massal: saring per pemegang akun, centang semua, **Ubah PIC › Ganti**, pilih orang dan perannya.
+3. Claude mengecek aturan script dan klaim produk.
+4. Claude membuat task satu per satu dengan `buat_task`. Brief lengkap langsung ditulis di task, tidak dibuatkan file terpisah supaya hemat token.
+5. Claude mencocokkan jumlah dan isinya dengan `daftar_task`, lalu melaporkan yang berhasil dan yang ditolak.
 
-| Kolom | Diisi |
+Pembagian kerja tetap walau peran tidak diisi di web: Jasson syuting, pemegang akun brief dan edit.
+
+**Nama akun di MCP:**
+
+| Akun TikTok | Ditulis |
 |---|---|
-| Judul [Usulan] | `Kode angle - akun - masalah`, misalnya `SP02 - abangmandor77 - kanopi bolong bekas paku` |
-| Brief | Brief lengkap |
-| Tayang / Produksi | Tanggal tayang / tanggal ambil gambar. Produksi tidak boleh sesudah Tayang |
-| Materi, Durasi, Rasio | video, 15–30 detik, 9:16 |
-| Penerima | Email pemegang akun dan Jasson, dipisah titik koma |
-| Platform + Akun | Persis seperti tab Pilihan. Toko: `TikTok · Aquaspray Official` dan `TikTok · Aqua Spray` (aquaspraycare). Pemasaran: `TikTok Shop · Marketing · @abangmandor77` |
-| Brand | Aquaspray |
-| SKU produk | 1 produk, nama sesuai tabel di bawah |
-| Objective | Toko: Awareness (menjadi Branding). Pemasaran: Conversion (menjadi Selling) |
-| Prioritas | normal |
-| Jumlah aset, Kampanye, Talent | kosong |
+| aquasprayofficial | `Aquaspray Official` |
+| aquaspraycare | `Aqua Spray` |
+| Akun pemasaran | `@abangmandor77`, dan seterusnya |
 
-**Hasil uji** (AQS-017): produk, rasio, akun, durasi, dan tanggal terisi benar. Peran PIC dan pilar kosong. Pilar dibiarkan kosong sampai ada di templat atau MCP.
+`@aquasprayofficial` ditolak karena dipakai Instagram dan YouTube sekaligus. `aquaspraycare` tanpa @ adalah Instagram.
 
-**File impor jangan di-commit.** Isinya email tim, sedangkan repo ini publik.
+**Hasil uji:** AQS-016 lewat MCP dan AQS-017 lewat impor, keduanya berhasil. Impor Excel menjadi cadangan kalau MCP bermasalah. File impor berisi email tim, jadi jangan di-commit.
 
 **Satu konten satu produk**, tidak boleh lebih. Nama produk di web:
 
@@ -199,7 +192,7 @@ Diputuskan Bona 1 Januari 2027, setelah MCP, Chrome, dan impor dicoba.
 
 ## 9. Yang masih terbuka
 
-- **Pilar dan peran PIC** belum ada di templat impor maupun MCP. Minta tim web menambahkannya.
+- **Lebih dari satu PIC lewat MCP** belum diuji. Dicek di gelombang pertama.
 - **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan. Persona akun lain di pipeline lama masih "contoh awal".
 - **Riwayat hook bersama** di repo, supaya Claude milik Bona, Asep, dan Rehan tidak memakai hook yang sama.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
