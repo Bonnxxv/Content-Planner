@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.1, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -11,11 +11,22 @@ Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sud
 | Bona | Bona | aquasprayofficial, aquaspraycare | 3 video per minggu per akun | 6 |
 | Asep | asep | abangmandor77, hajimandorr, kaklaras.official, obesitas_punya_cara, tukangajaib696 | 3 video per hari per akun | 105 |
 | Rehan | Muhammad Raihan Dwi Syaputra | mangudin.solusi, abangtukang42, asprayhomecare | 3 video per hari per akun | 63 |
-| Jasson | Jason Matthew Effruan | (semua akun) | Mengambil gambar setelah content plan jadi | |
+| Jasson | Jason Matthew Effruan | (semua akun) | Mengambil gambar setelah content plan jadi, dibantu tim | |
 
 Total 174 video per minggu: 168 akun pemasaran dan 6 akun toko.
 
 Fokus Januari 2027: kuantitas terpenuhi, kualitas dan CTR naik.
+
+**Porsi produk** akun pemasaran, sama besar:
+
+| Produk | Porsi | Video per minggu |
+|---|---|---|
+| Seal & Protect | 25% | 42 |
+| Gaps & Cracks | 25% | 42 |
+| FIXNAT | 25% | 42 |
+| SlipShield | 25% | 42 |
+
+Akun toko tidak dikunci ke porsi ini, tetapi mengikuti calon video bintang [Usulan].
 
 ## 2. Dua jalur konten
 
@@ -25,7 +36,7 @@ Fokus Januari 2027: kuantitas terpenuhi, kualitas dan CTR naik.
 | Pilar | Edukasi | Promosi |
 | Gaya | Soft sell, tanpa harga dan promo di video | Hard sell, ajakan ke keranjang kuning |
 | Ukuran utama | 2 video bintang per bulan | 3 video per hari per akun, CTR |
-| Sumber ide | Turunan video yang performanya sangat bagus | Bank angle, pemenang akun toko dan affiliate |
+| Sumber ide | Turunan video yang performanya sangat bagus | `modul/bank-angle.md`, pemenang akun toko dan affiliate |
 
 ## 3. Alur mingguan [Usulan]
 
@@ -36,7 +47,7 @@ Dikerjakan satu minggu di depan, supaya Jasson menerima daftar lengkap sebelum m
 | Senin | Tarik data winning, pilih angle, bagi ke akun | Claude, diperiksa Bona |
 | Selasa | Tulis brief lengkap per akun | Pemegang akun, dibantu Claude |
 | Rabu | Cek aturan, setujui brief, buat task Content | Bona menyetujui |
-| Rabu sampai Sabtu | Ambil gambar, lalu edit | Jasson, lalu pemegang akun |
+| Rabu sampai Sabtu | Ambil gambar, lalu edit | Jasson dibantu tim, lalu pemegang akun |
 | Senin sampai Minggu berikutnya | Tayang, lalu tautkan post ke task | Pemegang akun |
 
 ## 4. Riset: dari mana idenya
@@ -111,7 +122,7 @@ Penilaian 72 jam [Usulan]:
 **Durasi** selalu 15 sampai 30 detik. Patokannya ±4 kata per detik, jadi VO 60 sampai 115 kata.
 
 **Kata:**
-- Dilarang di semua akun: permanen, 100%, dijamin, garansi seumur hidup, anti gores, paling murah, termurah, nama merek lain, dan kalimat yang merendahkan tukang.
+- Dilarang di semua akun: permanen, selamanya, 100%, dijamin, pasti, garansi seumur hidup, anti gores, paling murah, termurah, nama merek lain, dan kalimat yang merendahkan tukang.
 - Boleh di akun pemasaran saja: checkout, keranjang kuning, harga, promo, diskon, buruan. Harga dan promo harus dicek dulu di toko. "Flash sale" dan "stok terbatas" hanya kalau memang benar.
 - Hashtag: wajib #AquaSpray ditambah 2 sampai 5 hashtag masalah. Dilarang #fyp, #viral, #foryou, #racuntiktok.
 
@@ -131,27 +142,57 @@ Maksimal 6.000 karakter supaya muat di task.
 
 ## 8. Task Content di web
 
-Satu video satu task, selalu jenis **Content** supaya muncul di kalender.
+Satu video satu task, selalu jenis **Content** supaya muncul di kalender. Task dibuat setelah Bona menyetujui daftarnya.
 
-| Isian | Akun toko | Akun pemasaran | Bisa lewat MCP? |
-|---|---|---|---|
-| Judul, brand, brief, rencana tayang | sesuai brief | sesuai brief | Ya |
-| Akun tujuan | akun toko | akun pemasaran | Ya |
-| Jenis dan durasi | Video, 15–30 detik | Video, 15–30 detik | Ya |
-| Kebutuhan | Branding | Selling | Ya |
-| PIC | Bona, Jason Matthew Effruan | pemegang akun, Jason Matthew Effruan | Nama saja |
-| Peran PIC | Bona: Brief dan Edit. Jason: Syuting | Pemegang akun: Brief dan Edit [Usulan]. Jason: Syuting | **Belum** |
-| Pilar | Edukasi | Promosi | **Belum** |
-| Produk | sesuai brief | sesuai brief | **Belum** |
-| Penempatan dan rasio | Reels / Short, 9:16 | Reels / Short, 9:16 | **Belum** |
-| Talent | kosong | kosong | Tidak diisi |
+### Isian
 
-Task dibuat setelah Bona menyetujui daftarnya.
+| Isian | Akun toko | Akun pemasaran |
+|---|---|---|
+| Brand | Aquaspray | Aquaspray |
+| Jenis dan durasi | Video, 15–30 detik | Video, 15–30 detik |
+| Kebutuhan | Branding | Selling |
+| Pilar | Edukasi | Promosi |
+| PIC Brief dan Edit | Bona | Pemegang akun (Asep atau Rehan) |
+| PIC Syuting | Jason Matthew Effruan | Jason Matthew Effruan |
+| Penempatan dan rasio | Reels / Short, 9:16 | Reels / Short, 9:16 |
+| Talent | kosong | kosong |
+
+### Jalur pembuatan
+
+| Jalur | Untuk | Alasan |
+|---|---|---|
+| **Impor Excel di web** | 168 task akun pemasaran per minggu | Sekali unggah sampai 500 baris, produk dan rasio ikut terisi |
+| **MCP `buat_task`** | 6 task akun toko, atau task susulan | Satu task sekali panggil, produk dan rasio tidak bisa diisi |
+
+Urutan jalur impor:
+1. Claude membuat file Excel sesuai templat.
+2. Bona mengunggah di Content › Impor, memeriksa pratinjau, lalu Simpan. Sebelum Simpan belum ada yang tersimpan.
+3. Saring task yang baru masuk, centang semua, lalu **Ubah PIC › Tambah**: Jason dengan peran Syuting.
+4. Ulangi untuk pemegang akun dengan peran Edit.
+5. Isi pilar. Belum ada kolomnya di templat, dan belum ditemukan ubah massalnya.
+
+### Isi kolom templat impor
+
+| Kolom | Diisi |
+|---|---|
+| Judul | `Kode angle - akun - masalah` [Usulan] |
+| Brief | Brief lengkap, maksimal 6.000 karakter |
+| Tayang / Produksi | Tanggal tayang / tanggal ambil gambar |
+| Materi, Durasi, Rasio | video, 15–30 detik, 9:16 |
+| Jumlah aset, Talent, Kampanye | kosong |
+| Penerima | Email pemegang akun saja, otomatis menjadi PIC brief |
+| Platform + Akun | Persis seperti di tab Pilihan, misalnya `TikTok Shop · Marketing · @abangmandor77` |
+| SKU produk | `Rubber Sealant Seal & Protect`, `Gaps & Crack Foam Sealant`, `FIXNAT Tile Grout`, `SlipShield Anti Slip Coating` |
+| Objective | Toko: Awareness (menjadi Branding). Pemasaran: Conversion (menjadi Selling) |
+| Prioritas | normal |
+
+**Email tidak ditulis di repo**, karena repo ini publik. File impor yang berisi email juga tidak ikut di-commit.
 
 ## 9. Yang masih terbuka
 
-- **Bank angle kurang.** 35 angle aktif × 2 akun = 70 slot per minggu, kebutuhannya 168. Perlu minimal 84 angle.
+- **Pilar belum bisa diisi massal.** Perlu ditanyakan ke tim web: bisakah kolom Pilar ditambahkan ke templat impor.
+- **Nama akun Official di templat.** Pilihan `TikTok Shop · Official` hanya memuat @aquaspraycare. Untuk @aquasprayofficial perlu diuji satu baris di pratinjau impor.
+- **Kampanye.** Satu-satunya pilihan di templat adalah "Musim Hujan Musim Cuan". Dikosongkan sampai Bona memutuskan.
 - **Persona belum ada** untuk kaklaras.official dan abangtukang42. Persona akun lain di pipeline lama masih "contoh awal".
-- **Cara mengisi pilar dan peran PIC** tanpa mengetik satu per satu.
 - **Riwayat hook bersama** di repo, supaya Claude milik Bona, Asep, dan Rehan tidak memakai hook yang sama.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
