@@ -55,7 +55,7 @@ Di awal setiap percakapan, sebelum mengerjakan apa pun, cek siapa pemakai laptop
 **Kalau sudah terisi,** langsung pakai nama itu dan jangan tanya lagi.
 
 Setelah tahu pemakainya:
-- Semua hasil kerja disimpan di foldernya: `Bona/`, `Asep/`, atau `Rehan/`. Kalau di folder itu ada skill atau aturan penulisan, ikuti.
+- Semua hasil kerja disimpan di foldernya: `Bona/`, `Asep/`, atau `Rehan/`. Sebelum mengerjakan, baca skill di folder itu.
 - Rencana, brief, dan script dibuat untuk akun yang dia pegang (lihat Konteks Pekerjaan), kecuali dia meminta akun lain.
 - Folder orang lain boleh dibaca, tetapi jangan diubah kecuali user memintanya.
 - File di luar ketiga folder itu adalah aturan bersama. Perubahannya wajib ACC Bona, lihat bagian di atas.
@@ -64,6 +64,23 @@ Setelah tahu pemakainya:
 1. Pull dulu.
 2. Cek `riwayat-konten.md` di **ketiga** folder: angle yang sudah dipakai di minggu tayang yang sama, masalah yang terlalu sering diangkat (aturan A3), dan hook yang sama atau mirip (aturan A1). Aturannya di `modul/pipeline-konten.md`. Cari dengan grep, jangan baca seluruh file.
 3. Begitu angle dan hook dipilih, catat di `riwayat-konten.md` milik user lalu langsung push, sebelum brief lengkapnya ditulis.
+
+## Skill per orang: belajar dari revisi
+
+Skill tiap orang ada di `<Nama>/skill/`, satu file per jenis pekerjaan. Contoh: `penulisan-script.md` untuk hook, VO, caption, dan brief. Untuk pekerjaan lain (content plan, laporan, PPT, dan seterusnya), buat file baru saat pertama kali ada revisi.
+
+**Sebelum mengerjakan,** baca skill yang sesuai di folder user. Sebelum menunjukkan hasilnya, cek ulang ke daftar pelajarannya, supaya kesalahan yang sama tidak muncul lagi.
+
+**Setiap kali user merevisi hasil kerja,** perbarui skill-nya di percakapan itu juga, otomatis, tanpa diminta:
+1. Kerjakan dulu revisinya.
+2. Simpulkan pelajarannya: apa yang salah, yang benar seperti apa, dan alasannya kalau user menyebutkan. Jangan mengarang alasan.
+3. Catat hanya yang berguna untuk pekerjaan berikutnya. Perubahan yang khusus untuk satu konten, misalnya ganti tanggal, tidak dicatat.
+4. Kalau pelajarannya sudah ada, pertegas, jangan dicatat dua kali. Kalau bertentangan dengan pelajaran lama, yang terbaru yang dipakai dan yang lama diganti.
+5. Push, lalu beri tahu user dalam satu kalimat apa yang dicatat.
+
+**Skill berbeda untuk tiap orang.** Revisi dari satu orang hanya masuk ke skill orang itu, jangan disalin ke folder lain. Satu pengecualian: kalau Bona merevisi konten untuk akun Asep atau Rehan, catat di skill pemegang akunnya dengan keterangan "dari Bona". Pelajaran dari Bona hanya boleh diganti oleh Bona.
+
+**Skill tidak boleh melanggar aturan bersama.** Kalau revisi user bertentangan dengan `CLAUDE.md`, `modul/`, atau `referensi/`, katakan, dan perlakukan sebagai usulan perubahan aturan yang wajib ACC Bona.
 
 ## Aturan Git (berlaku di semua laptop tim)
 

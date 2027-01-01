@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.12, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.13, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -99,13 +99,24 @@ Penilaian 72 jam [Usulan]:
 |---|---|---|
 | A1 | Kalimat hook yang sama tidak boleh dipakai lagi. Ide hook yang sama boleh dipakai lagi setelah **30 hari** sejak tayang terakhir, dihitung dari semua akun, asal kalimatnya dibuat berbeda. Mengganti satu dua kata atau ejaan belum dihitung berbeda | **Diubah** |
 | A2 | Kemiripan VO dengan naskah lama dan caption 90 hari terakhir di bawah 0,45 | Tetap |
-| A3 | 1 angle maksimal dipakai **2 akun** per minggu, dan 1 kali per minggu dalam satu akun. Akun pemasaran baru mengulang angle yang sama setelah 4 minggu. Akun toko: 1 masalah besar maksimal 1 video per minggu per akun [Usulan] | **Diubah** |
+| A3 | 1 angle maksimal dipakai **2 akun** per minggu, dan 1 kali per minggu dalam satu akun. Akun pemasaran baru mengulang angle yang sama setelah 4 minggu. Yang dihitung sama adalah **penyebabnya**, lihat di bawah | **Diubah** |
 | A4 | Varian beda minimal 2 dari 4: angle, tipe hook, akibat, lokasi | Tetap |
 | A5 | Struktur VO, lihat di bawah | **Diubah** untuk akun pemasaran |
 | A6 | Kata terlarang, lihat di bawah | **Diubah** untuk akun pemasaran |
 | A7 | Persona tetap per akun. Jeda antar akun **dihapus**. Jeda dalam satu akun 4 jam [Usulan] | **Diubah** |
+| A8 | Gambarnya bisa diambil dengan aman dan mudah, lihat di bawah | **Baru** |
 
-**Masalah besar** = beberapa angle yang di mata penonton terlihat sama. Contoh: kanopi bocor mencakup SP01, SP02, SP08, SP11, GC04, dan GC11. Ganti kode angle saja belum dihitung ganti masalah.
+**Media, masalah, penyebab.** Kanopi adalah medianya, bocor masalahnya, dan penyebabnya bisa bermacam-macam: lubang baut, bekas paku, sambungan antar lembar, celah tanpa flashing, dan seterusnya. Satu angle = satu penyebab. Media dan masalah yang sama boleh diangkat lagi asal penyebabnya berbeda. Yang tidak boleh terlalu sering adalah penyebab yang sama. Penyebabnya harus masuk akal terjadi di rumah dan mudah diambil gambarnya.
+
+**Kelayakan syuting (A8).** Jasson siap naik tangga dan membuat properti, selama masuk akal.
+
+| Cara ambil gambar | Boleh? |
+|---|---|
+| Berdiri di tangga, lalu menyemprot titik bocor dari bawah atau dari pinggir | Ya |
+| Membuat properti, misalnya selembar spandek atau beberapa genteng disusun di tempat rendah | Ya |
+| Naik dan berdiri di atas atap atau kanopi | **Tidak**, terlalu berisiko |
+
+Angle yang hanya bisa diambil dari atas atap tidak dipakai, kecuali bisa diganti properti.
 
 **Footage:** 1 footage = 1 video = 1 akun. Kalau 2 akun memakai angle yang sama, lokasi atau tangan, hook, dan alurnya harus beda. Ini pengganti jeda antar akun. Dasarnya: 11 sampai 17 Oktober 2026, 3 akun kena pembatasan karena footage diambil bareng, dan median views turun 79 sampai 95%.
 
@@ -134,7 +145,7 @@ Penilaian 72 jam [Usulan]:
 
 ## 7. Isi brief
 
-Maksimal 6.000 karakter supaya muat di task.
+Maksimal 6.000 karakter supaya muat di task. Sebelum menulis, baca `skill/penulisan-script.md` di folder pemegang akun.
 
 1. Dua baris pertama: `Produk: FIXNAT Tile Grout` dan `Pilar: Edukasi`. Lalu akun, angle, dan jam tayang (form task hanya punya tanggal, jadi jam ditulis di brief)
 2. Referensi: link video acuan dan pola yang diambil
@@ -198,6 +209,5 @@ Pembagian kerja tetap walau peran tidak diisi di web: Jasson syuting, pemegang a
 
 - **Lebih dari satu PIC lewat MCP** belum diuji. Dicek di gelombang pertama.
 - **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan, di folder masing-masing. Persona akun lain di pipeline lama masih "contoh awal".
-- **Batas masalah besar di akun toko** (A3) belum diputuskan Bona. Dasarnya: di Desember 2026, 8 dari 10 konten toko yang tercatat membahas kanopi.
 - **Hook akun pemasaran sebelum 2027** hampir semuanya tidak tercatat. Yang tersimpan hanya caption, bukan kalimat hook di video.
-- **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
+- **Skill penulisan** sudah ada di tiap folder. Milik Bona berisi pelajaran dari revisi 2026, milik Asep dan Rehan terisi begitu ada revisi pertama.

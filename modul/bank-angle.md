@@ -1,8 +1,8 @@
 # Bank Angle
 
-Versi 1, 1 Januari 2027. Isi: 96 angle, 24 per produk. 30 dari bank lama, 66 baru.
+Versi 1.1, 1 Januari 2027. Isi: 96 angle aktif, 24 per produk. SP13 dan SP24 ditahan, diganti SP25 dan SP26.
 
-Angle = satu masalah yang bisa dilihat kamera, di satu tempat. Angle bukan hook. Aturan pakai ulang hook ada di A1, aturan pengulangan angle di A3 (`modul/pipeline-konten.md`).
+Angle = satu penyebab masalah yang bisa dilihat kamera, di satu tempat. Media dan masalahnya boleh sama (misalnya kanopi bocor), penyebabnya yang dibedakan. Angle bukan hook. Aturan pakai ulang hook ada di A1, aturan pengulangan angle di A3 (`modul/pipeline-konten.md`).
 
 ## Cara pakai
 
@@ -37,7 +37,6 @@ Tanda di kolom Asal:
 | SP10 | Spandek atau seng berkarat, bolong kecil | Air netes ke dalam rumah | Atap spandek | Lama |
 | SP11 | Celah tipis kanopi ke tembok, di bawah 1 cm | Air merayap turun di tembok | Teras | Baru |
 | SP12 | Karet kepala baut atap spandek sudah getas | Bocor di banyak titik | Atap spandek | Baru |
-| SP13 | Semen bubungan genteng retak | Bocor di tengah rumah | Atap genteng | Baru |
 | SP14 | Pertemuan atap dengan tembok tetangga | Tembok dalam rumah basah | Atap samping | Baru |
 | SP15 | Dak jemuran retak di banyak titik | Kamar di bawahnya lembap | Dak jemuran | Baru |
 | SP16 | Sudut pertemuan dak dan dinding | Air mengendap lalu masuk | Dak | Baru |
@@ -48,9 +47,17 @@ Tanda di kolom Asal:
 | SP21 | Ember penampung di ruang tamu tiap hujan | Bangun malam untuk mengganti ember | Ruang tamu, lalu atap | Baru |
 | SP22 | Atap warung atau kios bocor | Barang dagangan basah | Warung | Baru |
 | SP23 | Sambungan pipa di bawah wastafel netes | Lemari bawah lembap dan lapuk | Dapur | Baru |
-| SP24 | Talang jurai, pertemuan dua sisi atap | Air masuk deras saat hujan lebat | Atap genteng | Baru |
+| SP25 | Lubang bor salah titik di kanopi | Netes di tempat yang tidak ada bautnya | Teras | Baru |
+| SP26 | Sambungan talang kanopi netes | Air jatuh tepat di depan pintu | Teras | Baru |
 
 **Wajib:** hanya untuk lubang dan celah di bawah 1 cm. Permukaan bersih dan kering, kocok 1 menit, 2–3 lapis, tidak kena air 24–48 jam. Hitam untuk luar ruangan; Putih, Abu-abu, atau Transparan untuk dalam ruangan (SP23).
+
+**Cara ambil gambar (A8, tidak boleh naik ke atas atap):**
+- Dari tangga: SP01, SP02, SP05, SP08, SP11, SP18, SP22, SP25, SP26.
+- Pakai properti di tempat rendah: SP09 (genteng), SP10 dan SP12 (selembar spandek atau seng).
+- SP03: cari atap asbes rendah yang terjangkau dari tangga, misalnya garasi atau kandang. Jangan membuat properti dengan memotong asbes.
+- SP04, SP14, SP17, dan SP21: hanya kalau sumber bocornya terjangkau dari tangga. SP04 dan SP21 boleh memakai properti untuk bagian atapnya.
+- SP06, SP15, SP16, SP19, dan SP20: hanya di dak yang punya tangga akses, jangan di dekat tepinya.
 
 **Hati-hati:**
 - SP03: asbes jangan diamplas, dibor, atau dipatahkan di video. Debunya berbahaya.
@@ -179,6 +186,7 @@ Tanda di kolom Asal:
 | Ember atau baskom bocor | Tidak ada di daftar media Product Knowledge v3 |
 | Kolam ikan, bak mandi, dinding luar rembes | Sudah nonaktif di bank lama |
 | Spray Gun Adapter (3 angle) | Bukan fokus Januari |
+| SP13 semen bubungan genteng, SP24 talang jurai | Hanya bisa diambil dari atas atap, dan sulit dibuat propertinya |
 
 ## Merawat bank ini
 
