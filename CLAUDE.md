@@ -25,6 +25,18 @@ Kirim ke layanan pihak ketiga (Google Drive, Figma, Higgsfield, dll.) **hanya ji
 ---
 
 
+## Aturan Git (berlaku di semua laptop tim)
+
+Repo ini dipakai bersama oleh Bona, Asep, dan Rehan, masing-masing dengan Claude di laptopnya sendiri. **Claude yang mengerjakan pull dan push, otomatis, tanpa perlu diminta atau bertanya dulu.** Semua langsung di branch `main`, tanpa branch baru atau pull request. Repo GitHub ini adalah pengecualian dari aturan "layanan pihak ketiga" di atas.
+
+1. **Sebelum mulai kerja:** jalankan `git pull --rebase --autostash`. Kalau `CLAUDE.md` atau file di `modul/` ikut berubah, baca ulang file itu.
+2. **Setelah ada hasil kerja yang selesai:** commit hanya file yang dikerjakan, sebut nama filenya satu per satu. Jangan pakai `git add .` atau `git add -A`. Tulis pesan commit singkat dalam bahasa Indonesia, lalu `git push`.
+3. **Kalau push ditolak** karena ada perubahan baru dari orang lain: pull lagi dengan perintah di nomor 1, lalu push ulang. **Jangan pernah** `git push --force`.
+4. **Kalau isi file bentrok (conflict):** berhenti, tunjukkan kedua versinya ke user, dan tunggu keputusan user. Jangan menimpa pekerjaan orang lain.
+5. **Kalau git meminta login:** minta user login sendiri dengan akun GitHub miliknya. Jangan meminta password atau token di chat.
+6. **Repo ini publik.** Jangan commit email tim, password, token, folder `impor/` (berisi email tim), atau `.DS_Store`.
+7. Di akhir, beri tahu user dalam satu kalimat apa yang sudah dikirim. Kalau push gagal, katakan gagal.
+
 ## Konteks Pekerjaan
 
 User adalah **Team Kreativ Aquaspray**.
