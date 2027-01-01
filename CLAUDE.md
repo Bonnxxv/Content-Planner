@@ -45,7 +45,7 @@ Setelah tahu pemakainya:
 
 **Supaya brief tidak bentrok,** sebelum membuat rencana, brief, atau script:
 1. Pull dulu.
-2. Cek `riwayat-konten.md` di **ketiga** folder: angle yang sudah dipakai di minggu tayang yang sama, dan hook yang pernah dipakai. Cari dengan grep, jangan baca seluruh file.
+2. Cek `riwayat-konten.md` di **ketiga** folder: angle yang sudah dipakai di minggu tayang yang sama, dan hook yang tayang terakhirnya belum lewat jarak waktu di aturan A1 (`modul/pipeline-konten.md`). Cari dengan grep, jangan baca seluruh file.
 3. Begitu angle dan hook dipilih, catat di `riwayat-konten.md` milik user lalu langsung push, sebelum brief lengkapnya ditulis.
 
 ## Aturan Git (berlaku di semua laptop tim)

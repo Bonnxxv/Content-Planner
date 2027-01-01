@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.10, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.11, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -97,7 +97,7 @@ Penilaian 72 jam [Usulan]:
 
 | Kode | Aturan | Status |
 |---|---|---|
-| A1 | Kalimat hook tidak boleh dipakai ulang, selamanya | Tetap |
+| A1 | Kalimat hook boleh dipakai lagi setelah **90 hari [Usulan]** sejak tayang terakhir, dihitung dari semua akun. Kalimat yang cuma diubah sedikit dianggap hook yang sama | **Diubah** |
 | A2 | Kemiripan VO dengan naskah lama dan caption 90 hari terakhir di bawah 0,45 | Tetap |
 | A3 | 1 angle maksimal dipakai **2 akun** per minggu, dan 1 kali per minggu dalam satu akun | **Diubah** |
 | A4 | Varian beda minimal 2 dari 4: angle, tipe hook, akibat, lokasi | Tetap |
@@ -196,5 +196,6 @@ Pembagian kerja tetap walau peran tidak diisi di web: Jasson syuting, pemegang a
 
 - **Lebih dari satu PIC lewat MCP** belum diuji. Dicek di gelombang pertama.
 - **Persona** kaklaras.official diisi sendiri oleh Asep, abangtukang42 oleh Rehan. Persona akun lain di pipeline lama masih "contoh awal".
-- **Hook lama** dari sebelum Januari 2027 belum dimasukkan ke `riwayat-konten.md`, jadi aturan A1 baru terjaga untuk konten baru.
+- **Jarak pakai ulang hook** (A1) belum diputuskan Bona. 90 hari diusulkan supaya sama dengan jendela cek caption di A2.
+- **Hook akun pemasaran sebelum 2027** hampir semuanya tidak tercatat. Yang tersimpan hanya caption, bukan kalimat hook di video.
 - **Skill penulisan** per orang di folder Bona, Asep, dan Rehan.
