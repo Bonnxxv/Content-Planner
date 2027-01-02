@@ -16,6 +16,8 @@ Dari Bona, 2 Januari 2027. Tentukan formatnya dulu sebelum menulis, dan sebutkan
 
 **`aquaspraycare` hanya memakai format 3.** Format 1 dan 2 khusus `aquasprayofficial`.
 
+**Script mendadak.** Script `aquasprayofficial` bisa diminta kapan saja di luar rencana mingguan, dan langsung dikerjakan. Ketiga format boleh dipakai. Caranya di `modul/pipeline-konten.md` bagian 3.
+
 ### Format 3: Selamat, kamu berhasil
 
 Sumbernya `Pilar.md` di project Markom milik Bona. Alurnya PST: masalah, solusi, lalu produk masuk di tengah langkah.

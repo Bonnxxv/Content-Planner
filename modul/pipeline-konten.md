@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.16, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.17, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -49,6 +49,19 @@ Dikerjakan satu minggu di depan, supaya Jasson menerima daftar lengkap sebelum m
 | Rabu | Cek aturan, setujui brief, buat task Content | Bona menyetujui |
 | Rabu sampai Sabtu | Ambil gambar, lalu edit | Jasson dibantu tim, lalu pemegang akun |
 | Senin sampai Minggu berikutnya | Tayang, lalu tautkan post ke task | Pemegang akun |
+
+### Script mendadak: khusus aquasprayofficial
+
+Diputuskan Bona 2 Januari 2027. Script untuk `aquasprayofficial` boleh diminta kapan saja, di luar rencana mingguan. Langsung dikerjakan, tanpa menunggu gelombang berikutnya. Aturan ini hanya untuk `aquasprayofficial`.
+
+Yang dilewati hanya antrean mingguannya. Cara kerjanya:
+
+1. Pull, lalu cek angle dan hook di riwayat ketiga folder, seperti biasa. Kalau angle-nya sudah penuh minggu itu (A3), beri tahu Bona dan tawarkan penyebab lain.
+2. Pilih format, produk, angle, dan hook. Yang tidak disebut Bona dipilih Claude, lalu disebutkan pilihannya. Langsung catat di riwayat Bona dengan status `rencana` dan push, supaya Asep dan Rehan tidak memakai angle atau hook yang sama.
+3. Tulis script-nya sesuai aturan script dan Product Knowledge, lalu tunjukkan ke Bona. Kalau hook-nya berubah saat revisi, betulkan juga di riwayat.
+4. Task di web dibuat hanya kalau Bona memintanya.
+
+Script mendadak dihitung sebagai tambahan, di luar target 3 video per minggu [Usulan].
 
 ## 4. Riset: dari mana idenya
 
@@ -180,7 +193,7 @@ Satu video satu task, selalu jenis **Content** supaya muncul di kalender. Task d
 
 Diputuskan Bona 1 Januari 2027, setelah MCP, Chrome, dan impor Excel dicoba.
 
-1. Claude mengecek riwayat ketiga folder, lalu menampilkan rencana satu gelombang: akun, tanggal, angle, produk, hook, dan inti VO. Angle dan hook dicatat di riwayat dengan status `rencana`.
+1. Claude mengecek riwayat ketiga folder, lalu menampilkan rencana satu gelombang (kecuali script mendadak, lihat bagian 3): akun, tanggal, angle, produk, hook, dan inti VO. Angle dan hook dicatat di riwayat dengan status `rencana`.
 2. Bona mengoreksi sampai final, lalu menyetujui. Semua revisi terjadi di tahap ini, karena mengubah detail task setelah dibuat tidak dianjurkan.
 3. Claude mengecek aturan script dan klaim produk.
 4. Claude membuat task satu per satu dengan `buat_task`. Brief lengkap langsung ditulis di task, tidak dibuatkan file terpisah supaya hemat token.
