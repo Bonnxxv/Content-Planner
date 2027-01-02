@@ -87,3 +87,4 @@ Pernah ditulis di New Performance, tetapi tidak ditemukan pernah tayang. Boleh d
 | 2026-12-23 | aquaspraycare | Gaps & Cracks | GC04 | Sama-sama kanopi bocor, tapi celah yang ini sama yang ini cara nutupnya beda. | tayang? |
 | 2026-12-24 | aquasprayofficial | Seal & Protect | SP01 | Kanopi bocor terus tiap hujan, ternyata airnya masuk dari lubang baut yang bolong kayak gini. | tayang |
 | 2026-12-27 | aquaspraycare | Seal & Protect | - | Atap udah ditambal sendiri, tapi pas hujan masih bocor kayak gini. | tayang? |
+| 2027-01, tanggal menyusul | aquasprayofficial | Gaps & Cracks | - | Lisplang rumah telanjur hancur kayak gini, gara-gara bekas rembesan air. | rencana |
