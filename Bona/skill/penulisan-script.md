@@ -104,3 +104,14 @@ Untuk ditiru gaya dan alurnya. Kalimatnya jangan disalin.
 > Kanopi kelihatan udah rapet, tapi tiap hujan deres tetep rembes kayak gini. Masalahnya emang di sambungan kanopi sama tembok. Kelihatannya nempel, padahal masih ada celah kecil yang sering banget disepelein. Alhasil air hujan masuk lewat situ, dan lantainya basah lagi. Jadi mau gak mau, celahnya mesti ditutup dari sekarang.
 >
 > Gak perlu bongkar kanopi, cukup pakai spray PU foam penutup celah kayak gini. Kocok dulu, semprot ke sambungannya, tunggu foam-nya ngembang sampai keras, terus potong sisanya pakai cutter. Celahnya ketutup, air ketahan di luar, dan lantai gak basah lagi tiap hujan. Jadi kalau kanopi di rumah masih rembes, mending langsung ditutup aja pakai Gaps and Cracks.
+
+**Seal & Protect, `aquaspraycare`, format 3, 2 Januari 2027**
+
+> Kalo kamu nemu kanopi yang netes di sambungannya kayak gini,  
+> terus kamu bersihin dulu sambungannya,  
+> terus kamu lap sampai bener-bener kering,  
+> terus kamu kocok kalengnya satu menit,  
+> terus kamu semprot pake Seals and Protects begini sampai ketutup rata,  
+> terus kamu tunggu kering, dan semprot lagi sampai dua atau tiga lapis,  
+> abis itu kamu diemin satu sampai dua hari sampai kering sempurna,  
+> selamat, kamu berhasil nutup sambungan kanopi yang bocor, dan teras kamu gak becek lagi tiap hujan.
