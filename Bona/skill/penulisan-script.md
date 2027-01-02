@@ -4,6 +4,30 @@ Untuk akun `aquasprayofficial` dan `aquaspraycare` (edukasi, soft sell).
 
 Claude membaca file ini sebelum menulis hook, VO, caption, atau brief, dan mengecek ulang sebelum menunjukkan hasilnya. Isinya bertambah setiap kali Bona merevisi. Aturan bersama di `modul/pipeline-konten.md` tetap berlaku di atas file ini.
 
+## Beda aquasprayofficial dan aquaspraycare
+
+Dari keputusan di project Content Automation, 8–12 Desember 2026. Disetujui Bona untuk dipakai di sini pada 2 Januari 2027.
+
+Persona keduanya sama: akun resmi Aquaspray. Masalah dan produknya boleh sama, selama masih dalam batas A3, tetapi kontennya tidak boleh kembar.
+
+| Bagian | `aquasprayofficial` | `aquaspraycare` |
+|---|---|---|
+| Kalimat | Hook, VO, teks hook, dan caption ditulis sendiri | Ditulis baru, bukan versi ubahan dari Official |
+| Footage | Klip yang sudah dipakai Care tidak dipakai lagi | Klip yang sudah dipakai Official tidak dipakai lagi |
+| Gaya teks hook | Putih tebal bergaris hitam, tanpa kotak, sama dengan subtitle | Huruf besar putih di dalam kotak gelap bersudut membulat |
+| Masalah cacing | Boleh | **Dilarang** di hook, VO, teks hook, caption, hashtag, dan gambar |
+
+**Bahasa khusus `aquaspraycare`: lebih kasual.**
+
+- Kalimatnya pendek, satu gagasan per kalimat, dengan urutan kata orang ngobrol: "Gampang kok caranya", bukan "Caranya praktis".
+- Pakai: udah, gak, aja, kebuka, nyelip, abis itu, terus, dicuekin, keguyur, ujung-ujungnya, tinggal semprot aja.
+- Hindari: sudah, tidak, terbuka, kemudian, lalu, dan perintah seperti buku manual ("Arahin kalengnya, terus semprot langsung ke …").
+- Partikel nih, kok, deh, ya secukupnya, jangan bertumpuk. Tetap sopan.
+- Nama alat mengikuti yang terlihat di video. Kalau yang dipakai scraper, sebut scraper, bukan kape.
+- Sebelum ditunjukkan, baca keras-keras. Kalau terdengar seperti membaca brosur, tulis ulang.
+
+Kalau satu masalah dipakai di kedua akun, bandingkan kedua naskahnya sebelum ditunjukkan ke Bona, dan tulis pembeda footage-nya di catatan untuk Jasson.
+
 ## Pelajaran dari revisi
 
 | Bagian | Jangan | Lakukan | Dari |
