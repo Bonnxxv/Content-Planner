@@ -116,7 +116,7 @@ Penilaian 72 jam [Usulan]:
 | Membuat properti, misalnya selembar spandek atau beberapa genteng disusun di tempat rendah | Ya |
 | Naik dan berdiri di atas atap atau kanopi | **Tidak**, terlalu berisiko |
 
-Angle yang hanya bisa diambil dari atas atap tidak dipakai, kecuali bisa diganti properti atau video AI.
+Angle yang hanya bisa diambil dari atas atap tidak dipakai, kecuali bisa diganti properti, atau video AI di akun Asep.
 
 **Video AI di akun Asep.** Beberapa akun Asep memakai video AI untuk ilustrasi ekstrem, misalnya orang naik ke atap. Tabel di atas hanya berlaku untuk syuting sungguhan, jadi adegan AI seperti itu boleh. Masalah yang diangkat di akun Asep disesuaikan oleh Asep sendiri. Diputuskan Bona 2 Januari 2027.
 

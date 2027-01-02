@@ -20,9 +20,10 @@ Isi awalnya diambil 2 Januari 2027 dari project Content Automation di server: sk
 
 Dari Bona, 2 Januari 2027.
 
-- Masalah yang diangkat disesuaikan oleh Asep sendiri. Bank angle dipakai sebagai pilihan, bukan batasan.
+- Masalah yang diangkat disesuaikan oleh Asep sendiri.
 - Adegan ekstrem, misalnya orang naik ke atap, boleh dibuat dengan video AI. Larangan naik atap hanya untuk syuting sungguhan.
-- Di brief, tandai bagian mana yang video AI dan mana yang disyuting, supaya Jasson tidak mengambil adegan yang berisiko.
+
+Saran Claude, belum diputuskan: di brief, tandai bagian yang memakai video AI supaya Jasson tidak ikut mengambil adegan itu.
 
 ## Jangan disalin dari naskah server
 
