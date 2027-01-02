@@ -18,13 +18,35 @@ Dari Bona, 2 Januari 2027. Tentukan formatnya dulu sebelum menulis, dan sebutkan
 
 ### Format 3: Selamat, kamu berhasil
 
-Konsep dari Bona: "kalau kamu begini, terus kamu giniin, setelah itu kamu ituin, habis itu kamu iniin, selamat, kamu berhasil nambal atap bocor di rumah dan kamu …"
+Sumbernya `Pilar.md` di project Markom milik Bona. Alurnya PST: masalah, solusi, lalu produk masuk di tengah langkah.
 
-1. **Pembuka:** "Kalau …", langsung menyebut masalahnya.
-2. **Langkah:** berurutan dan menyambung, memakai "kamu" dan kata sambung terus, setelah itu, abis itu. Satu langkah satu gambar. Urutannya mengikuti cara pakai di Product Knowledge v3.
-3. **Penutup:** "Selamat, kamu berhasil [yang dikerjakan] di rumah, dan kamu [manfaat yang langsung terasa]." Kalimat ini wajib ada dan letaknya di akhir, bukan di hook.
+**Satu kalimat panjang yang terus menyambung dari awal sampai "selamat".** Tidak dipecah menjadi beberapa kalimat, supaya orang menunggu akhirnya.
 
-Pelajaran tentang Jembatan dan Penutup di bawah hanya untuk format 1 dan 2. Pelajaran lainnya tetap berlaku, termasuk nama produk cukup sekali di kalimat terakhir.
+| Urutan | Bunyinya | Isi |
+|---|---|---|
+| 1 | "Kalo kamu nemu … kayak gini," | Masalahnya, langsung terlihat di gambar pertama |
+| 2 | "terus kamu …," diulang di tiap langkah | Satu langkah satu baris satu gambar. Semua baris dibuka "terus kamu" |
+| 3 | "terus kamu [tuang atau semprot] … [nama produk] begini," | Nama produk disebut **sekali, di langkah ini**, saat produknya dipakai |
+| 4 | "abis itu kamu tunggu sampai kering," | Waktu tunggu mengikuti Product Knowledge v3 |
+| 5 | "selamat, kamu berhasil nutup [sumber masalahnya], dan [hasilnya di rumah]." | Penutup. Tidak ada ajakan beli |
+
+- **Tanpa teks hook di layar,** supaya orang penasaran. Teks kecil hanya untuk penanda waktu, misalnya "1–2 hari kemudian".
+- **Tanpa** akibat, jembatan, alasan, dan penjelasan produk.
+- Sapaan: `aquaspraycare` memakai "kamu", `aquasprayofficial` memakai "kalian".
+- Ejaan: kalo, terus, abis itu, pake.
+- Durasi sekitar 20 detik.
+
+Contoh asli dari Bona, untuk `aquasprayofficial`. Masalah cacing tidak dipakai di `aquaspraycare`.
+
+> Kalo kalian nemu cacing yang keluar dari celah kloset kayak gini  
+> terus kalian siram cacingnya pake air sampe ilang  
+> terus kalian lap permukaannya pake kain sampe kering  
+> terus kalian tutup celah nat keramiknya pake cairan fixnat begini  
+> terus kalian rapihin biar cairannya gak berantakan  
+> abis itu kalian tunggu sampe mengering sempurna  
+> selamat, kalian berhasil nutup celah nat keramik yang jadi sumber cacing keluar, dan kamar mandi kalian jadi bersih dari cacing
+
+Pelajaran tentang Jembatan, Manfaat, Penutup, dan Merek di bawah hanya untuk format 1 dan 2.
 
 ## Beda aquasprayofficial dan aquaspraycare
 
@@ -36,12 +58,12 @@ Persona keduanya sama: akun resmi Aquaspray. Masalah dan produknya boleh sama, s
 |---|---|---|
 | Kalimat | Hook, VO, teks hook, dan caption ditulis sendiri | Ditulis baru, bukan versi ubahan dari Official |
 | Footage | Klip yang sudah dipakai Care tidak dipakai lagi | Klip yang sudah dipakai Official tidak dipakai lagi |
-| Gaya teks hook | Putih tebal bergaris hitam, tanpa kotak, sama dengan subtitle | Huruf besar putih di dalam kotak gelap bersudut membulat |
+| Teks hook | Putih tebal bergaris hitam, tanpa kotak, sama dengan subtitle. Di format 3 tidak ada | Tidak ada, karena hanya memakai format 3 |
 | Masalah cacing | Boleh | **Dilarang** di hook, VO, teks hook, caption, hashtag, dan gambar |
 
 **Bahasa khusus `aquaspraycare`: lebih kasual.**
 
-- Kalimatnya pendek, satu gagasan per kalimat, dengan urutan kata orang ngobrol: "Gampang kok caranya", bukan "Caranya praktis".
+- Tiap langkah pendek, satu gagasan, dengan urutan kata orang ngobrol: "Gampang kok caranya", bukan "Caranya praktis".
 - Pakai: udah, gak, aja, kebuka, nyelip, abis itu, terus, dicuekin, keguyur, ujung-ujungnya, tinggal semprot aja.
 - Hindari: sudah, tidak, terbuka, kemudian, lalu, dan perintah seperti buku manual ("Arahin kalengnya, terus semprot langsung ke …").
 - Partikel nih, kok, deh, ya secukupnya, jangan bertumpuk. Tetap sopan.
@@ -64,7 +86,8 @@ Kalau satu masalah dipakai di kedua akun, bandingkan kedua naskahnya sebelum dit
 | Penutup | Mengulang cerita dari hook | Pendek dan lembut: "Jadi kalau ..., mending langsung ditutup aja pakai ..." | 13 dan 25 Nov 2026 |
 | Merek | Menyebut merek berkali-kali atau di awal | Sekali saja, di kalimat terakhir | 18 Okt 2026 |
 | Bahasa | Kata yang kaku: biaya makin "besar", "tetap" | Bahasa lisan: makin "mahal", "tetep", "mesti", "emang", "alhasil", "sering banget disepelein", "aja" | 13 dan 25 Nov 2026 |
-| Bahasa | Pengulangan untuk gaya ("basah lagi, basah lagi") | Sebut sekali saja | 25 Nov 2026 |
+| Bahasa | Pengulangan untuk gaya ("basah lagi, basah lagi") | Sebut sekali saja. Pengecualian: "terus kamu" di format 3 memang diulang | 25 Nov 2026 |
+| Format 3 | Dipecah jadi beberapa kalimat, langkahnya dijelaskan panjang, nama produk di kalimat terakhir | Satu kalimat menyambung, tiap langkah dibuka "terus kamu", nama produk di langkah pemakaian | 2 Jan 2027 |
 
 ## Contoh naskah final dari Bona
 

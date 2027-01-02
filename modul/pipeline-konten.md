@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.15, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.16, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -126,7 +126,7 @@ Angle yang hanya bisa diambil dari atas atap tidak dipakai, kecuali bisa diganti
 
 **Struktur akun toko:** 2 paragraf seperti aturan lama. Masalah, akibat, jembatan, lalu solusi, cara pakai, dan nama produk di kalimat terakhir.
 
-Pengecualian: format "Selamat, kamu berhasil" berisi rangkaian langkah tanpa jembatan. `aquaspraycare` hanya memakai format ini. Ketiga format akun toko ada di `Bona/skill/penulisan-script.md`. Diputuskan Bona 2 Januari 2027.
+Pengecualian: format "Selamat, kamu berhasil" adalah satu rangkaian langkah tanpa akibat, tanpa jembatan, dan tanpa teks hook di layar. Nama produk disebut di langkah pemakaiannya. `aquaspraycare` hanya memakai format ini. Ketiga format akun toko ada di `Bona/skill/penulisan-script.md`. Diputuskan Bona 2 Januari 2027.
 
 **Struktur akun pemasaran [Usulan]:**
 
@@ -153,7 +153,7 @@ Maksimal 6.000 karakter supaya muat di task. Sebelum menulis, baca `skill/penuli
 
 1. Dua baris pertama: `Produk: FIXNAT Tile Grout` dan `Pilar: Edukasi`. Lalu akun, angle, dan jam tayang (form task hanya punya tanggal, jadi jam ditulis di brief)
 2. Referensi: link video acuan dan pola yang diambil
-3. Teks hook: 1 utama dan 2 cadangan
+3. Teks hook: 1 utama dan 2 cadangan. Format "Selamat, kamu berhasil" tidak memakai teks hook
 4. Naskah VO
 5. Urutan gambar per detik dan teks di layar
 6. Caption dan hashtag
