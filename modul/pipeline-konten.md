@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.17, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.18, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -61,7 +61,7 @@ Yang dilewati hanya antrean mingguannya. Cara kerjanya:
 3. Tulis script-nya sesuai aturan script dan Product Knowledge, lalu tunjukkan ke Bona. Kalau hook-nya berubah saat revisi, betulkan juga di riwayat.
 4. Task di web dibuat hanya kalau Bona memintanya.
 
-Script mendadak dihitung sebagai tambahan, di luar target 3 video per minggu [Usulan].
+**Script mendadak masuk hitungan target 3 video per minggu,** bukan tambahan. Kalau minggu itu sudah terisi 3, sebutkan ketiganya ke Bona dan tanya mana yang digeser. Setelah Bona memilih, betulkan tanggal atau statusnya di riwayat.
 
 ## 4. Riset: dari mana idenya
 
