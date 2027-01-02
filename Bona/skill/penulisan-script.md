@@ -4,6 +4,28 @@ Untuk akun `aquasprayofficial` dan `aquaspraycare` (edukasi, soft sell).
 
 Claude membaca file ini sebelum menulis hook, VO, caption, atau brief, dan mengecek ulang sebelum menunjukkan hasilnya. Isinya bertambah setiap kali Bona merevisi. Aturan bersama di `modul/pipeline-konten.md` tetap berlaku di atas file ini.
 
+## Format konten
+
+Dari Bona, 2 Januari 2027. Tentukan formatnya dulu sebelum menulis, dan sebutkan di rencana dan brief.
+
+| Format | Akun | Ciri |
+|---|---|---|
+| 1. Konten biasa | `aquasprayofficial` | How to dengan alur PAS: masalah, akibat, solusi |
+| 2. Cara nyeleneh | `aquasprayofficial` | Dibuka dengan cara menambal yang aneh, misalnya atap ditambal permen karet, bocor ditambal lakban, atau ditutup plastik. Lanjutannya tetap PAS |
+| 3. Selamat, kamu berhasil | `aquasprayofficial` dan `aquaspraycare` | Rangkaian langkah yang ditutup "Selamat, kamu berhasil …" |
+
+**`aquaspraycare` hanya memakai format 3.** Format 1 dan 2 khusus `aquasprayofficial`.
+
+### Format 3: Selamat, kamu berhasil
+
+Konsep dari Bona: "kalau kamu begini, terus kamu giniin, setelah itu kamu ituin, habis itu kamu iniin, selamat, kamu berhasil nambal atap bocor di rumah dan kamu …"
+
+1. **Pembuka:** "Kalau …", langsung menyebut masalahnya.
+2. **Langkah:** berurutan dan menyambung, memakai "kamu" dan kata sambung terus, setelah itu, abis itu. Satu langkah satu gambar. Urutannya mengikuti cara pakai di Product Knowledge v3.
+3. **Penutup:** "Selamat, kamu berhasil [yang dikerjakan] di rumah, dan kamu [manfaat yang langsung terasa]." Kalimat ini wajib ada dan letaknya di akhir, bukan di hook.
+
+Pelajaran tentang Jembatan dan Penutup di bawah hanya untuk format 1 dan 2. Pelajaran lainnya tetap berlaku, termasuk nama produk cukup sekali di kalimat terakhir.
+
 ## Beda aquasprayofficial dan aquaspraycare
 
 Dari keputusan di project Content Automation, 8–12 Desember 2026. Disetujui Bona untuk dipakai di sini pada 2 Januari 2027.

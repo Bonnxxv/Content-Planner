@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.14, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.15, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -125,6 +125,8 @@ Angle yang hanya bisa diambil dari atas atap tidak dipakai, kecuali bisa diganti
 **Cek bentrok antar orang:** sebelum memilih angle dan hook, pull dulu lalu cek `riwayat-konten.md` di folder Bona, Asep, dan Rehan. Batas A3 dihitung dari gabungan ketiganya. Begitu dipilih, catat di riwayat milik sendiri dan langsung push.
 
 **Struktur akun toko:** 2 paragraf seperti aturan lama. Masalah, akibat, jembatan, lalu solusi, cara pakai, dan nama produk di kalimat terakhir.
+
+Pengecualian: format "Selamat, kamu berhasil" berisi rangkaian langkah tanpa jembatan. `aquaspraycare` hanya memakai format ini. Ketiga format akun toko ada di `Bona/skill/penulisan-script.md`. Diputuskan Bona 2 Januari 2027.
 
 **Struktur akun pemasaran [Usulan]:**
 
