@@ -1,6 +1,6 @@
 # Bank Angle
 
-Versi 1.1, 1 Januari 2027. Isi: 96 angle aktif, 24 per produk. SP13 dan SP24 ditahan, diganti SP25 dan SP26.
+Versi 1.2, 2 Januari 2027. Isi: 96 angle aktif, 24 per produk. SP13 dan SP24 ditahan, diganti SP25 dan SP26.
 
 Angle = satu penyebab masalah yang bisa dilihat kamera, di satu tempat. Media dan masalahnya boleh sama (misalnya kanopi bocor), penyebabnya yang dibedakan. Angle bukan hook. Aturan pakai ulang hook ada di A1, aturan pengulangan angle di A3 (`modul/pipeline-konten.md`).
 
@@ -52,7 +52,7 @@ Tanda di kolom Asal:
 
 **Wajib:** hanya untuk lubang dan celah di bawah 1 cm. Permukaan bersih dan kering, kocok 1 menit, 2–3 lapis, tidak kena air 24–48 jam. Hitam untuk luar ruangan; Putih, Abu-abu, atau Transparan untuk dalam ruangan (SP23).
 
-**Cara ambil gambar (A8, tidak boleh naik ke atas atap):**
+**Cara ambil gambar (A8, syuting sungguhan tidak boleh naik ke atas atap):**
 - Dari tangga: SP01, SP02, SP05, SP08, SP11, SP18, SP22, SP25, SP26.
 - Pakai properti di tempat rendah: SP09 (genteng), SP10 dan SP12 (selembar spandek atau seng).
 - SP03: cari atap asbes rendah yang terjangkau dari tangga, misalnya garasi atau kandang. Jangan membuat properti dengan memotong asbes.
@@ -186,7 +186,7 @@ Tanda di kolom Asal:
 | Ember atau baskom bocor | Tidak ada di daftar media Product Knowledge v3 |
 | Kolam ikan, bak mandi, dinding luar rembes | Sudah nonaktif di bank lama |
 | Spray Gun Adapter (3 angle) | Bukan fokus Januari |
-| SP13 semen bubungan genteng, SP24 talang jurai | Hanya bisa diambil dari atas atap, dan sulit dibuat propertinya |
+| SP13 semen bubungan genteng, SP24 talang jurai | Hanya bisa diambil dari atas atap, dan sulit dibuat propertinya. Akun Asep boleh memakainya dengan video AI |
 
 ## Merawat bank ini
 

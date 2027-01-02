@@ -1,6 +1,6 @@
 # Pipeline Konten Internal Performance
 
-Versi 1.13, 1 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
+Versi 1.14, 2 Januari 2027. Penyesuaian dari pipeline lama (project New Performance).
 
 Tanda **[Usulan]** = belum diputuskan Bona, masih bisa diubah. Tanpa tanda = sudah diputuskan, atau aturan lama yang tetap berlaku.
 
@@ -104,7 +104,7 @@ Penilaian 72 jam [Usulan]:
 | A5 | Struktur VO, lihat di bawah | **Diubah** untuk akun pemasaran |
 | A6 | Kata terlarang, lihat di bawah | **Diubah** untuk akun pemasaran |
 | A7 | Persona tetap per akun. Jeda antar akun **dihapus**. Jeda dalam satu akun 4 jam [Usulan] | **Diubah** |
-| A8 | Gambarnya bisa diambil dengan aman dan mudah, lihat di bawah | **Baru** |
+| A8 | Gambarnya bisa diambil dengan aman dan mudah. Adegan ekstrem di akun Asep boleh memakai video AI, lihat di bawah | **Baru** |
 
 **Media, masalah, penyebab.** Kanopi adalah medianya, bocor masalahnya, dan penyebabnya bisa bermacam-macam: lubang baut, bekas paku, sambungan antar lembar, celah tanpa flashing, dan seterusnya. Satu angle = satu penyebab. Media dan masalah yang sama boleh diangkat lagi asal penyebabnya berbeda. Yang tidak boleh terlalu sering adalah penyebab yang sama. Penyebabnya harus masuk akal terjadi di rumah dan mudah diambil gambarnya.
 
@@ -116,7 +116,9 @@ Penilaian 72 jam [Usulan]:
 | Membuat properti, misalnya selembar spandek atau beberapa genteng disusun di tempat rendah | Ya |
 | Naik dan berdiri di atas atap atau kanopi | **Tidak**, terlalu berisiko |
 
-Angle yang hanya bisa diambil dari atas atap tidak dipakai, kecuali bisa diganti properti.
+Angle yang hanya bisa diambil dari atas atap tidak dipakai, kecuali bisa diganti properti atau video AI.
+
+**Video AI di akun Asep.** Beberapa akun Asep memakai video AI untuk ilustrasi ekstrem, misalnya orang naik ke atap. Tabel di atas hanya berlaku untuk syuting sungguhan, jadi adegan AI seperti itu boleh. Masalah yang diangkat di akun Asep disesuaikan oleh Asep sendiri. Diputuskan Bona 2 Januari 2027.
 
 **Footage:** 1 footage = 1 video = 1 akun. Kalau 2 akun memakai angle yang sama, lokasi atau tangan, hook, dan alurnya harus beda. Ini pengganti jeda antar akun. Dasarnya: 11 sampai 17 Oktober 2026, 3 akun kena pembatasan karena footage diambil bareng, dan median views turun 79 sampai 95%.
 

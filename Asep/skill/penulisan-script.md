@@ -16,6 +16,14 @@ Isi awalnya diambil 2 Januari 2027 dari project Content Automation di server: sk
 - **Tiap kalimat menempel ke gambar yang sedang tampil.** Kalimat akibat yang umum dibuang.
 - **Antar akun tidak boleh terdengar sama.** Selain nama produk dan ajakan keranjang, tidak ada kalimat yang dipakai bersama.
 
+## Masalah yang diangkat dan video AI
+
+Dari Bona, 2 Januari 2027.
+
+- Masalah yang diangkat disesuaikan oleh Asep sendiri. Bank angle dipakai sebagai pilihan, bukan batasan.
+- Adegan ekstrem, misalnya orang naik ke atap, boleh dibuat dengan video AI. Larangan naik atap hanya untuk syuting sungguhan.
+- Di brief, tandai bagian mana yang video AI dan mana yang disyuting, supaya Jasson tidak mengambil adegan yang berisiko.
+
 ## Jangan disalin dari naskah server
 
 Beberapa keterangan di naskah dan brief server berbeda dengan `referensi/2026-12-17_product-knowledge-v3.md`. Yang dipakai selalu Product Knowledge v3.
